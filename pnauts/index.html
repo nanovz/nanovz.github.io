@@ -11,25 +11,22 @@
 </head>
 <body>
 <h1>Policenauts Decompiled</h1>
-<p>
-  Started: 2026-12-10<br>
-  Ended: Ongoing
-</p>
-<p>
-  Currently a in progress attempt to decompile Policenauts. The repo is <a href="https://github.com/nanovz/policenauts-decompiled"> here. </a>
-</p>
-<p>
-  This first started using autopilot in decompdecomp and a local LLM. Many matches were made.
-</p>
-<h2>Helping</h2>
-<p>
-  If you want to help here are some instructions on how to contribute.
 
-  <h3> With DecompDecomp (Most straightforward to use AI agents with) </h3>
-  Notice: This will create a fork of the project, make sure you make a pull request.
-  <a href="See here for decompdecomp guide for public decomping"> https://github.com/n-delic/decompdecomp/blob/main/docs/GUIDE.md#public-decomps</a>
-  Make sure you make a pull request if you make progress.
-</p>
-
+  <p>
+    currently in progress attempt to decompile Japanese copy of policenauts for the PS1. Originally this was using decompdecomp but am switching to something simplier. 
+  </p>
+  <h2>Goal</h2>
+  <p>
+    it would be nice to preserve policenauts. its an interesting game. 
+    Right now it can be played on emulators on PC, but it would be nice to
+    have a fully reproducible build in C in a readable form. This will probably take a while
+  </p>
+  <h2>Progress</h2>
+  I first tried using decompdecomp since it was essnentially a "all in one" way of doing this, and I could hook up local models to it.
+  the most powerful gpu I had was only had a nvidia 2060M, which wasn't able to run a model strong enough to write accurate code. quite a lot of hand writing was required to help it out. 
+  Local models would be ideal since that is my preference, but the hardware i had didnt have enough ram and vram for a larger model (or more importantly, larger context for docs etc.)
+  Additionally, im switching the project from decompdecomp to plain make files and some shell scripts for a build system. 
+  <h2>repo</h2>
+  there is no repo yet - 2026-12-28
 </body>
 </html>
