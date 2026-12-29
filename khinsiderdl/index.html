@@ -1,0 +1,69 @@
+<html color-mode="user"></html>
+
+<head>
+<title>khinsider-dl</title>
+
+<link rel="stylesheet" href="/css/mvp.css">
+<a href="/"><-- Home</a>
+
+</head>
+
+<body>
+<h1>khinsider downloader cli python script</h1>
+<time datetime="2026-12-28">December 28 2026</time><br>
+<p>
+script that mass downloads khinside audio. youtube-dl  probably would never allow khinsider support since its a pirate site, so i made this.<br>
+<a href="https://github.com/nanovz/khinsider-dl"> Repo is here </a>
+</p>
+<h2> features </h2>
+<p>
+    this can download songs from urls of individual songs and can download an entire album too. 
+</p>
+<p>
+    you can set a specific output directory too. this is pretty barebones but works.
+</p>
+<h2> note on format of downloaded audio</h2>
+<p>
+You can specify a format you want to download (mp3, ogg, flac). The song will not be converted if a format isnt avaliable, instead it just falls back to another format. 
+</p>
+<h2>usage</h2>
+<p><pre><code>khinsider-dl [options] URL</code></pre>
+
+<table>
+  <thead>
+    <tr>
+      <th>Argument</th>
+      <th>Description</th>
+      <th>Default</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>URL</code></td>
+      <td>Album or song page URL (can appear anywhere on the command line)</td>
+      <td>required</td>
+    </tr>
+    <tr>
+      <td><code>-o, --output DIR</code></td>
+      <td>Output directory</td>
+      <td><code>./</code></td>
+    </tr>
+    <tr>
+      <td><code>-f, --format {mp3,flac,ogg}</code></td>
+      <td>Preferred file format. If it isn't available, the next best is used in the order flac → mp3 → ogg</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><code>-h, --help</code></td>
+      <td>Show help and exit</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+</p>
+<h3>Example</h3><br>
+<code>
+khinsider-dl https://downloads.khinsider.com/game-soundtracks/album/minecraft khinsider-dl -f flac 
+</code>
+</p>
+</body>
